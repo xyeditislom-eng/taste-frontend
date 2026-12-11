@@ -122,10 +122,10 @@ Do not hand over a page you have not looked at. Serve it over http (e.g. `python
 then open it with the browser tool available in the session (or headless Chrome) and screenshot it
 at 1440x900, 1024x768, 768x1024 and 390x844. Read each screenshot against
 `references/checklist.md`: one section per screen, equal edges, nothing empty or cut, no horizontal
-scroll at 320, contrast, tap sizes. Run the copy lint:
+scroll at 320, contrast, tap sizes. Run the copy lint (`<skill>` is the folder this SKILL.md is in):
 
 ```bash
-python3 -I ~/.claude/skills/taste-frontend/scripts/copy_check.py index.html
+python3 -I <skill>/scripts/copy_check.py index.html
 ```
 
 Fix every FAIL and either fix each WARN or say why it stays. Up to three fix rounds; then report

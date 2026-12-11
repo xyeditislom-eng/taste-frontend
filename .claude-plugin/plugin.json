@@ -1,0 +1,11 @@
+{
+  "name": "taste-frontend",
+  "version": "1.0.0",
+  "description": "Build company websites and landing pages that look made by a real business, not a generic AI template. Plain copy, one design system, real photos and UI, restrained motion, checked in a browser. Works for English, Uzbek and Russian requests.",
+  "author": { "name": "xyeditislom-eng", "url": "https://github.com/xyeditislom-eng" },
+  "homepage": "https://github.com/xyeditislom-eng/taste-frontend",
+  "repository": "https://github.com/xyeditislom-eng/taste-frontend",
+  "license": "MIT",
+  "keywords": ["skills", "frontend", "web-design", "landing-page", "copywriting", "uzbek"],
+  "skills": "./skills/"
+}

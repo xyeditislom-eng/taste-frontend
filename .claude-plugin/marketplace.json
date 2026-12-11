@@ -1,0 +1,19 @@
+{
+  "name": "taste-frontend",
+  "description": "Anti-template frontend skill for Claude Code: real-business websites instead of generic AI landing pages.",
+  "owner": { "name": "xyeditislom-eng", "url": "https://github.com/xyeditislom-eng" },
+  "plugins": [
+    {
+      "name": "taste-frontend",
+      "description": "Build company websites and landing pages that look made by a real business, not a generic AI template. English, Uzbek and Russian triggers.",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": ["./skills/taste-frontend"],
+      "author": { "name": "xyeditislom-eng" },
+      "homepage": "https://github.com/xyeditislom-eng/taste-frontend",
+      "repository": "https://github.com/xyeditislom-eng/taste-frontend",
+      "license": "MIT",
+      "keywords": ["skills", "frontend", "web-design", "landing-page", "uzbek"]
+    }
+  ]
+}
